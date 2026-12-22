@@ -1,0 +1,6 @@
+{
+  "name": "PhotoSwipe",
+  "description": "Application mobile de tri de photothèque par glissement : parcourez vos photos et vidéos une par une, conservez ou sélectionnez à supprimer en toute sécurité et hors ligne.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
